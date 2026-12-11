@@ -11,6 +11,12 @@ pip install -r requirements.txt
 python -m apps.planner
 ```
 
+## Скриншоты
+
+![planner-adaptation](docs/screenshots/planner-adaptation.png)
+![planner-calendar](docs/screenshots/planner-calendar.png)
+![planner-console](docs/screenshots/planner-console.png)
+
 ### planner (этап 2)
 
 Открыть http://127.0.0.1:8001 — «Командная консоль дня»: тёмная
@@ -104,6 +110,10 @@ NLU календаря — regex-парсер (понимает «завтра/�
   или `POST /api/adaptation/reset` соответствующего приложения.
 - Полный сброс companion (память + диалог + персона + эмоции): кнопка
   `↺` в сайдбаре или `POST /api/reset`.
+- Экспорт/импорт полного состояния одним JSON: `GET /api/export` и
+  `POST /api/import` во всех трёх приложениях; кнопки — в футере
+  companion (⇩/⇧), в «Настройки → Данные → Состояние» planner и
+  «Редакция → Состояние редакции» quiz.
 
 ## Внешние сервисы
 
@@ -202,3 +212,8 @@ RSS/Atom-парсер на фикстурах, regex-парсер событий
 парсинг LLM-JSON (валидный/битый/обёрнутый), адаптация сложности и
 интересов, API-эндпоинты всех трёх приложений через TestClient — всё
 в офлайн-режиме без ключа и сети.
+## Материалы
+
+- [История работы с ИИ](docs/AI_HISTORY.md)
+- [Все скриншоты](docs/screenshots/)
+
